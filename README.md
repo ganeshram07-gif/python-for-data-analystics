@@ -214,12 +214,9 @@ This establishes a strong foundation for advanced data science and analytics app
 ## Author
 
 **Ganesh Ram S**  
-**Computer Science Student**  
-**Madurai, Tamil Nadu, India**  
+**Computer Application Student**  
+**Thoothukudi, Tamil Nadu, India**  
 **Date**: February 24, 2026
 
-**Google Colab**: [Link to your notebook]  
-**GitHub**: [SPGanesh-23/Python-DS-Projects](https://github.com/SPGanesh-23/Python-DS-Projects)
 ```
 
-**Copy-paste this entire markdown as your GitHub README.md** - Perfect match for your existing style and professor requirements! 🎓
